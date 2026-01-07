@@ -1,0 +1,41 @@
+# ==============================================================================
+# Configuración de Retargeting para Mano Derecha del Robot Tienkung
+# ==============================================================================
+
+retargeting:
+  type: DexPilot
+  
+  urdf_path: "inspire_hand/inspire_hand_right.urdf"
+  
+  target_joint_names:
+    - R_thumb_proximal_yaw_joint
+    - R_thumb_proximal_pitch_joint
+    - R_index_proximal_joint
+    - R_middle_proximal_joint
+    - R_ring_proximal_joint
+    - R_pinky_proximal_joint
+  
+  wrist_link_name: "R_hand_base_link"
+  
+  finger_tip_link_names:
+    - R_thumb_tip
+    - R_index_tip
+    - R_middle_tip
+    - R_ring_tip
+    - R_pinky_tip
+  
+  # Índices WebXR para DexPilot
+  target_link_human_indices_dexpilot:
+    - [8, 12, 16, 20, 12, 16, 20, 16, 20, 20, 0, 0, 0, 0, 0]
+    - [4, 4, 4, 4, 8, 8, 8, 12, 12, 16, 4, 8, 12, 16, 20]
+  
+  scaling_factor: 1.33  # Calibrado 2026-01-07
+  low_pass_alpha: 0.2
+  
+  normal_delta: 4e-3
+  huber_delta: 2e-2
+  project_dist: 0.03
+  escape_dist: 0.05
+  
+  has_joint_limits: true
+  ignore_mimic_joint: false

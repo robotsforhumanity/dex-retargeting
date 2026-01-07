@@ -29,6 +29,7 @@ class RobotName(enum.Enum):
     ability = enum.auto()
     inspire = enum.auto()
     panda = enum.auto()
+    tienkung = enum.auto()  # Robot Tienkung humanoid
 
 
 class RetargetingType(enum.Enum):
@@ -50,6 +51,7 @@ ROBOT_NAME_MAP = {
     RobotName.ability: "ability_hand",
     RobotName.inspire: "inspire_hand",
     RobotName.panda: "panda_gripper",
+    RobotName.tienkung: "tienkung_hand",
 }
 
 ROBOT_NAMES = list(ROBOT_NAME_MAP.keys())
